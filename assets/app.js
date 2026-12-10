@@ -13,7 +13,7 @@
   function rows(r){return r.map(function(x){return '<tr class="'+(x[2]||'')+'"><td>'+x[0]+'</td><td class="'+(x[3]||'')+'">'+x[1]+'</td></tr>'}).join('')}
 
   function calc(){
-    var L=num('premio',0), bonusPct=num('p-bonus',15)/100, inpsPct=num('p-inps',9.19)/100, impPct=num('p-imp',1)/100;
+    var L=num('premio',0), bonusPct=num('p-bonus',15)/100, inpsPct=num('p-inps',9.49)/100, impPct=num('p-imp',1)/100;
     var inps=L*inpsPct, imponibile=L-inps, imposta=imponibile*impPct, cash=imponibile-imposta;
     var soglia=num('p-soglia',1000), ecc=Math.max(0,L-soglia), bonus=ecc*bonusPct, wel=L+bonus, diff=wel-cash;
     $('soglia-txt').textContent=eur.format(soglia);
